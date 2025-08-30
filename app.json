@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "09c8dbd4-684c-4473-a243-f090b37691ad"
+      }
+    },
+    "android": {
+      "package": "com.ibrahimag.senex_livraison"
+    },
+    "ios": {
+      "bundleIdentifier": "ibrahimag",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
+}
